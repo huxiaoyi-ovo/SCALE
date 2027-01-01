@@ -22,4 +22,4 @@ The research core is only `P x lambda` and E0/E1/E2 -> E3 prediction. Phase 0 is
 
 If a feature cannot clearly help answer RQ1 or RQ2, do not implement it by default.
 
-Long-term model routing: a high-capability primary model exclusively owns requirements, architecture, scientific and risk decisions, contracts, and final acceptance. Select the lowest-cost sufficient single submodel only for bounded mechanical work; the primary model performs small, coupled tasks directly. Submodels may not expand scope or nest delegation. The primary model reviews the resulting diff and validation evidence.
+Keep scope, scientific decisions and acceptance with the primary reviewer. If work is delegated, limit it to one bounded task and review its diff and validation evidence.
